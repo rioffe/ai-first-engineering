@@ -3,11 +3,14 @@ title: Rebuilding for an AI-First World
 author: Engineering Strategy
 ---
 
-# Rebuilding for an AI-First World
-## From Code to Harness
+Rebuilding for an AI-First World
+-----
+From Code to Harness
+-----
 <!-- end_slide -->
 
-# AI-Assisted vs. AI-First Engineering
+AI-Assisted vs. AI-First Engineering
+-----
 
 *   **AI-Assisted:** Bolting AI (like Copilot) onto existing workflows.
     *   10-20% efficiency gains; process remains the same.
@@ -15,7 +18,8 @@ author: Engineering Strategy
     *   **The Shift:** Stop asking "how can AI help engineers?" and start asking "how do we restructure so AI builds, and engineers provide direction?".
 <!-- end_slide -->
 
-# Dismantling Human-Speed Bottlenecks
+Dismantling Human-Speed Bottlenecks
+-----
 
 Traditional processes become the constraint when build times drop from months to hours.
 
@@ -24,14 +28,16 @@ Traditional processes become the constraint when build times drop from months to
 *   **The Headcount Bottleneck:** Redesigning to allow 10 engineers to match the output of 100.
 <!-- end_slide -->
 
-# Reworking for Legibility: The Monorepo
+Reworking for Legibility: The Monorepo
+-----
 
 *   **Scattered Systems = Opaque:** AI cannot reason about cross-service implications in fragmented repos.
 *   **The Unified Codebase:** Moving to a **monorepo** makes the system "legible" for agents.
 *   **The Principle:** Pull the system into a form agents can **inspect, validate, and modify**.
 <!-- end_slide -->
 
-# The AI-First Stack: Infrastructure & Tools
+The AI-First Stack: Infrastructure & Tools
+-----
 
 | Category | Primary Tools Used |
 | :--- | :--- |
@@ -43,7 +49,8 @@ Traditional processes become the constraint when build times drop from months to
 | **Management** | **Linear** (AI-auto-created tickets) |
 <!-- end_slide -->
 
-# The Self-Healing Feedback Loop
+The Self-Healing Feedback Loop
+-----
 
 ```rust
 // The Self-Healing Loop
@@ -54,7 +61,8 @@ Traditional processes become the constraint when build times drop from months to
 ```
 <!-- end_slide -->
 
-# The Results: Shipping at "Agent Speed"
+The Results: Shipping at "Agent Speed"
+-----
 
 | Metric | Before | After |
 | :--- | :--- | :--- |
@@ -63,7 +71,8 @@ Traditional processes become the constraint when build times drop from months to
 | **Equivalent Output** | >100 people | **5-10 core engineers** |
 <!-- end_slide -->
 
-# New Roles: The Architect vs. The Operator
+New Roles: The Architect vs. The Operator
+-----
 
 *   **The Architect:** Designs SOPs, architecture boundaries, and "what good looks to".
     *   **Core Skill:** Deep critical thinking. You **criticize AI**, find holes, and stress-test arguments.
@@ -71,7 +80,8 @@ Traditional processes become the constraint when build times drop from months to
     *   **Adaptability:** Junior engineers often adapt faster because they lack a "decade of habits to unlearn".
 <!-- end_slide -->
 
-# Beyond Engineering: The Autonomous Org
+Beyond Engineering: The Autonomous Org
+-----
 
 If engineering ships in hours but marketing takes a week, **marketing is the bottleneck**.
 
@@ -81,11 +91,13 @@ If engineering ships in hours but marketing takes a week, **marketing is the bot
     *   **Health:** AI-generated analytics and database summaries.
 <!-- end_slide -->
 
-# Conclusion: Strategic Roadmap
+Conclusion: Strategic Roadmap
+-----
 
 *   **Build the Harness First:** Focus on testing and validation before scaling agents.
 *   **Standardize One Pipeline:** One system, one standard, whether human or AI-conceived.
 *   **Value Shift:** Engineer value is moving from **code output** to **decision quality and product taste**.
 <!-- end_slide -->
 
-# The End
+The End
+-----
