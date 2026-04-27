@@ -4,7 +4,7 @@ This repository contains documentation, research, and technical reports regardin
 
 **Note: This work is based on the research and insights presented in Peter Pang's article, a copy of which is included in the repository as `Why Your “AI-First” Strategy Is Probably Wrong.pdf`. (Source: [Twitter/X](https://x.com/intuitiveml/status/2043545596699750791?s=20))
 
-You can explore an interactive deep dive into this topic using this [NotebookLM Notebook](https://notebooklm.google.com/notebook/03_6635d2-0314-498f-ac94-4b31ce663873).
+You can explore an interactive deep dive into this topic using this [NotebookLM Notebook](https://notebooklm.google.com/notebook/036635d2-0314-498f-ac94-4b31ce663873).
 
 ## Overview
 
