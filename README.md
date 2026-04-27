@@ -2,6 +2,8 @@
 
 This repository contains documentation, research, and technical reports regarding the transition from traditional engineering workflows to **AI-First/Agent-Speed** engineering models.
 
+**Note: This work is based on the research and insights presented in Peter Pang's article, a copy of which is included in the repository as `Why Your “AI-First” Strategy Is Probably Wrong.pdf`. (Source: [Twitter/X](https://x.com/intuitiveml/status/2043545596699750791?s=20))
+
 ## Overview
 
 The core thesis of this project is that as AI agents become the primary builders of software, engineering organizations must restructure their "harness"—the infrastructure, tooling, and processes—to be "legible" to AI. This transition allows for a massive increase in deployment frequency (from weeks to multiple times per day).
